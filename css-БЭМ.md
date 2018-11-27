@@ -44,13 +44,14 @@ block-name__elem-name_mod-name_mod-val
 Пример
 HTML-реализация:
 
+  class="header__button button button_theme_islands"
+
     header__button — элемент блока 'header';
 
     button — блок;
 
     button_theme_islands — модификатор.
 
-class="header__button button button_theme_islands"
 
 
  **Стилизация групп блоков**
