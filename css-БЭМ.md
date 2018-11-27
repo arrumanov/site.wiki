@@ -50,7 +50,8 @@ HTML-реализация:
 
     button_theme_islands — модификатор.
 
-  class="header__button button button_theme_islands"
+class="header__button button button_theme_islands"
+
 
  **Стилизация групп блоков**
 Несмотря на то, что групповые селекторы позволяют быстро изменить дизайн страницы, такой подход увеличивает связанность кода.
