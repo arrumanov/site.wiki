@@ -43,12 +43,10 @@ block-name__elem-name_mod-name_mod-val
 Значением атрибута class может быть разделенный пробелами список слов. Это позволяет использовать разные БЭМ-сущности на одном DOM-узле (называется микс).
 Пример
 HTML-реализация:
-<header class="header">
-    <!--
     `header__button` — элемент блока `header`;
     `button` — блок;
     `button_theme_islands` — модификатор.
-    -->
+<header class="header">
     <button class="header__button button button_theme_islands">...</button>
 </header>
 
