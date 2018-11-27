@@ -1,35 +1,59 @@
 Название идентификаторов (“id”) указывается в верблюжьей нотации. Первое слово начинается с маленькой буквы. Напр.:
+
 btnSubmit
 
 
+
 Наименование классов начинается с “psp”. Напр.: 
+
 psp-button-submit__text
 
 
+
 Сокращения для основных контролов
+
 Window — wnd
 
 Button — btn
 
 Panel — pnl
+
 Combobox — cbox
+
 Column — clm
+
 Store — store
+
 TextBox — tbox
+
 MultiCombo — mcb
+
 Datepicker — dpicker
+
 Number — number
+
 Label — lbl
+
 TextArea — textar
+
 Dropdownlist — ddl
+
 Splitter — spl
+
 Grid — grid
+
 MultiSelect — mslt
+
 Checkbox — cb
+
 Listbox — lbox
+
 ButtonGroup — btngroup
+
 ListView — lview
+
 RadioButton — rb
+
 Слова, часто используемые в CSS-классах
 Изображения
 image, img, picture, pic — картинка
