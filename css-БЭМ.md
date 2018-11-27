@@ -46,9 +46,9 @@ HTML-реализация:
     `header__button` — элемент блока `header`;
     `button` — блок;
     `button_theme_islands` — модификатор.
-<header class="header">
+`<header class="header">
     <button class="header__button button button_theme_islands">...</button>
-</header>
+</header>`
 
  **Стилизация групп блоков**
 Несмотря на то, что групповые селекторы позволяют быстро изменить дизайн страницы, такой подход увеличивает связанность кода.
